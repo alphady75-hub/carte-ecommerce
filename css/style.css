@@ -1,0 +1,119 @@
+/* Importation de la police depuis google font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Configuration des couleurs */
+:root{
+  --blue-color: #2563eb;
+  --green-color: #2c7a2c;
+  --light-color: #b8b8b8;
+  --gray-color: #f4f4f4;
+  --gray-dark-color: #555;
+  --white-color: #fff;
+  --produit-card-border-color: #ddd;
+}
+
+/* Réinitialisation */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--gray-color);
+  font-family: 'Poppins', sans-serif;
+  padding: 50px;
+}
+
+h1 {
+  text-align: center;
+  padding: 20px 40px;
+}
+
+/* Carte produit */
+.produit-card {
+  width: 400px;
+  background: var(--white-color);
+  border: 1px solid var(--produit-card-border-color);
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+/* Effet Hover */
+.produit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Image centrée */
+.produit-card img {
+  display: block;
+  border-radius: 15px;
+  width: 70%;
+  margin: 20px auto;
+}
+
+/* Zone texte */
+.produit-card-content {
+  padding: 20px;
+}
+
+.produit-card-content h2 {
+  font-size: 20px;
+}
+
+.produit-card-content p {
+  color: var(--gray-dark-color);
+  line-height: 1.5;
+}
+.produit-card-content .categories,
+.produit-card-content p,
+.produit-card-content .categorie,
+.prix-section{
+  margin-bottom: 10px;
+  display: block;
+}
+.produit-card-content .categories a{
+  text-decoration: none;
+  color: var(--light-color);
+  display: inline-block;
+  padding: 4px 10px;
+  border: 1px solid var(--produit-card-border-color);
+  border-radius: 6px;
+  font-size: 12px;
+}
+.produit-card-content .categories a:hover{
+  color: var(--white-color);
+  background: var(--blue-color);
+  border-color: var(--blue-color);
+  transition: 1s;
+}
+.produit-card-content .prix {
+  margin-bottom: 20px;
+  font-size: 1em;
+  font-weight: bold;
+  color: var(--green-color);
+}
+.produit-card-content .promo{
+  color: var(--light-color);
+  text-decoration: line-through;
+}
+.produit-card-content .bouton {
+  display: block;
+  text-align: center;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: var(--blue-color);
+  text-decoration: none;
+  color: var(--white-color);
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.produit-card-content .bouton:hover {
+  background: var(--blue-color);
+}
